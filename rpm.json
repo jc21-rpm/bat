@@ -3,6 +3,6 @@
   "publish": {
     "PACKAGE": "bat",
     "GH_USER": "jc21-rpm",
-    "VERSION": "0.25.0"
+    "VERSION": "0.27.0"
   }
 }

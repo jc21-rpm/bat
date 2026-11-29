@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           bat
-Version:        0.25.0
+Version:        0.27.0
 Release:        1%{?dist}
 Summary:        A cat clone with syntax highlighting and Git integration.
 Group:          Applications/System
@@ -37,6 +37,9 @@ rm -rf %{buildroot}
 /usr/bin/bat
 
 %changelog
+* Mon Nov 30 2026 Jamie Curnow <jc@jc21.com> - 0.27.0-1
+- v0.27.0
+
 * Wed Jan 08 2025 Jamie Curnow <jc@jc21.com> - 0.25.0-1
 - v0.25.0
 
